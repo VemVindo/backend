@@ -363,7 +363,7 @@ jobs:
       # PR de fork recebe token so de leitura: o relatorio fica so no resumo.
       - name: Comentario no PR
         if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           header: ci-backend
           path: relatorio.md
